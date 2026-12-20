@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>뮬라웨어 리뉴얼 · yu-na kang</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="mark" href="index.html">YNK</a>
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="index.html#projects">PROJECTS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="case-hero">
+      <img src="images/thumb-mule.jpg" alt="뮬라웨어 리뉴얼 메인 화면" />
+      <div>
+        <p class="kicker">03 · 2023.12 – 2024.10</p>
+        <h1>뮬라웨어 리뉴얼</h1>
+        <p class="lead">PC 화면에서 상품 탐색과 상세 정보 확인의 문제를 먼저 찾고, 같은 UX 개선 방향을 모바일에도 적용해 릴리즈했습니다. 포트폴리오에서는 PC 화면을 중심으로 소개합니다.</p>
+        <div class="pills"><span class="pill">Web</span><span class="pill">Mobile</span></div>
+      </div>
+    </section>
+    <hr class="rule" />
+    <section class="facts">
+      <div>
+        <h2>목표</h2>
+        <ul>
+          <li>프로모션과 상품 정보의 시각적 위계를 나눕니다.</li>
+          <li>상세 정보와 구매 영역을 구분해, 살펴보는 과정에서 구매로 이어지게 합니다.</li>
+          <li>브랜드 정체성이 메인과 상세에서 같이 읽히게 합니다.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>역할</h2>
+        <p>실무, 릴리즈 완료. PM으로 문제 정의, 기능 기획, 디자인 시스템, UI 디자인을 맡았습니다. 디자인은 100%, 기획은 90%입니다. Figma.</p>
+      </div>
+      <div>
+        <h2>기간</h2>
+        <p>2023.12 – 2024.10</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>1. 프로젝트 배경 및 문제점</h2>
+      <p>뮬라웨어 리뉴얼은 PC 화면을 중심으로 문제를 분석하고 개선한 프로젝트입니다. 모바일 화면도 함께 리디자인하여 실제 릴리즈했지만, 주요 문제점이 더 분명하게 드러난 PC 화면을 중심으로 개선 과정을 보여 줍니다.</p>
+      <p>핵심은 PC 화면에서 발견한 문제를 먼저 개선하고, 모바일에도 같은 UX 개선 방향을 적용했다는 점입니다.</p>
+    </section>
+
+    <section class="block">
+      <h2>2. PC 사용자 행동 분석</h2>
+      <p>Hotjar와 Microsoft Clarity의 히트맵 및 사용자 행동 분석을 활용했습니다.</p>
+      <p>PC 메인 페이지에서 상품을 탐색하는 행동을 확인한 결과, 좌우 화살표 버튼과 슬라이더를 통해 추가 상품을 확인해야 하는 구조가 상품 노출과 탐색을 제한할 수 있다는 문제를 발견했습니다.</p>
+      <p>상세 화면에서도 상품 정보를 충분히 확인하지 못하거나, 구매로 이어지기 전에 화면을 반복해서 살펴봐야 하는 흐름에 주목했습니다.</p>
+    </section>
+
+    <section class="block">
+      <h2>3. AS-IS 메인 페이지</h2>
+      <p>기존 PC 메인에서는 추천 상품이 한 화면에 4개씩 노출됐습니다. 더 많은 상품을 보려면 좌우 화살표를 누르거나 슬라이더를 이동해야 했습니다.</p>
+      <figure class="screen">
+        <img src="images/mule-main-asis.png" alt="뮬라웨어 PC 메인 AS-IS. 추천 상품 4개가 한 줄로 보이고 좌우 화살표가 있는 화면" />
+        <figcaption>AS-IS. 추천 상품이 4개씩 보이고, 다음 상품은 화살표로 넘겨야 합니다</figcaption>
+      </figure>
+    </section>
+
+    <section class="block">
+      <h2>4. 상품 노출 구조의 문제점</h2>
+      <p>한 번에 4개만 보이는 구조에서는 사용자가 상품을 비교하기 전에 추가 조작을 해야 했습니다. 화살표와 슬라이더에 의존하면 더 많은 상품이 한눈에 들어오지 않고, 메인에서 상품 정보에 닿는 과정도 길어집니다.</p>
+      <p>단순히 상품을 많이 보여 주는 것이 아니라, 탐색 과정의 불필요한 조작을 줄이고 상품 비교를 쉽게 만드는 것이 개선의 기준이었습니다.</p>
+    </section>
+
+    <section class="block">
+      <h2>5. TO-BE 메인 페이지</h2>
+      <p>기존에 한 번에 4개 노출되던 상품을 8개까지 확인할 수 있도록 배치를 바꿨습니다. 왼쪽에는 1&amp;1 콘텐츠를 두고, 오른쪽에는 상품을 두 줄로 보여 한 화면에서 더 많은 상품을 비교할 수 있게 했습니다.</p>
+      <ul>
+        <li>상품 노출 수를 4개에서 8개로 넓혔습니다.</li>
+        <li>좌우 화살표와 슬라이더 조작에 의존하던 탐색 구조를 개선했습니다.</li>
+        <li>한 화면에서 더 많은 상품을 확인하고 비교할 수 있게 구성했습니다.</li>
+        <li>상품 탐색 과정의 추가 조작 부담을 줄였습니다.</li>
+        <li>메인 페이지에서 상품 정보에 닿기 쉽게 했습니다.</li>
+      </ul>
+      <p>상품 목록 아래에는 카카오 쿠폰과 앱 결제 할인처럼, 구매 전에 확인할 혜택 배너를 따로 두었습니다.</p>
+      <figure class="screen">
+        <img src="images/mule-main-tobe.png" alt="뮬라웨어 PC 메인 TO-BE. 1&amp;1 콘텐츠 옆에 상품 8개가 보이고 혜택 배너가 있는 화면" />
+        <figcaption>TO-BE. 한 화면에서 상품 8개를 보고, 혜택 배너를 이어서 확인합니다</figcaption>
+      </figure>
+    </section>
+
+    <section class="block">
+      <h2>6. AS-IS 상세페이지</h2>
+      <p>기존 상세페이지는 왼쪽에 상품 이미지 한 장이 크게 있고, 오른쪽에는 가격 아래로 색상 칩이 길게 이어졌습니다. 상의와 하의 색상을 작은 칩과 색상명으로 반복해서 고르게 되어 있어, 착용 모습을 보면서 옵션을 비교하기 어려웠습니다.</p>
+      <p>구매 버튼과 결제 혜택은 긴 옵션 목록 아래에 있어, 상품 정보를 확인하는 과정과 구매 행동이 한 흐름으로 이어지지 않았습니다.</p>
+      <figure class="screen">
+        <img src="images/mule-detail-asis.png" alt="뮬라웨어 PC 상세 AS-IS. 왼쪽 상품 이미지와 오른쪽의 긴 색상 칩 목록" />
+        <figcaption>AS-IS 상세. 색상 칩이 길게 이어지고, 구매 영역은 그 아래에 있습니다</figcaption>
+      </figure>
+    </section>
+
+    <section class="block">
+      <h2>7. TO-BE 상세페이지</h2>
+      <p>개선된 상세페이지는 왼쪽에서 착용 이미지를 여러 장 내려 보고, 오른쪽에서 가격, 혜택, 색상, 사이즈, 구매 버튼을 이어서 고르게 나눴습니다. 상품을 살펴보는 동안 구매 정보가 옆에 남아, 상세 콘텐츠와 구매 정보가 구분됩니다.</p>
+      <p>색상은 착용 이미지와 함께 고르고, 상의와 하의처럼 옵션이 나뉘는 상품은 각 옵션의 사이즈를 따로 선택하게 했습니다. 구매 버튼은 장바구니와 바로 구매로 나눠, 상세 정보를 본 뒤의 다음 행동이 분명하게 보이게 했습니다. 연관 상품은 구매 영역 아래에 따로 두었습니다.</p>
+      <figure class="screen">
+        <img src="images/mule-detail-tobe.png" alt="뮬라웨어 PC 상세 TO-BE. 왼쪽에 착용 이미지, 오른쪽에 가격과 옵션, 구매 버튼" />
+        <figcaption>TO-BE 상세. 왼쪽 착용 이미지와 오른쪽 가격, 옵션, 구매 버튼</figcaption>
+      </figure>
+    </section>
+
+    <section class="block">
+      <h2>8. 모바일 릴리즈</h2>
+      <p>PC 화면에서 주요 UX 문제를 발견하고 개선 방향을 구체화했으며, 동일한 디자인 원칙을 모바일 화면에도 적용해 반응형 환경에서 일관된 사용자 경험을 제공하도록 개선했습니다.</p>
+      <p>포트폴리오에서는 주요 개선 과정이 명확하게 드러나는 PC 화면을 중심으로 소개합니다.</p>
+    </section>
+
+    <nav class="next">
+      <a href="kakao.html">← 고객센터, 선물하기</a>
+      <a href="ai.html">골핑 AI 피팅 서비스 UX 개선 연구 →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>yu-na kang · <a href="mailto:alienjm@naver.com">alienjm@naver.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
