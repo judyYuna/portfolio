@@ -1,4 +1,4 @@
-@import url("fonts/noto-sans-kr.css");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap");
 
 :root {
   --ink: #111111;
@@ -16,7 +16,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--body);
-  font-family: "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+  font-family: "IBM Plex Sans KR", "Apple SD Gothic Neo", sans-serif;
   font-size: 18px;
   line-height: 1.55;
   word-break: keep-all;
